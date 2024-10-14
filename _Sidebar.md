@@ -1,5 +1,5 @@
 # [Home](Home)
 
-## Boddy
+1. [Informacion](Contacto)
 
 ### Footer
